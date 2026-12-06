@@ -1,5 +1,5 @@
 /* ============================================================
-   Arva Flour Mills — Timeline / Learn page styles
+   Arva Flour Mills: Timeline / Learn page styles
    Themed to blend with arvaflourmills.com
    ============================================================ */
 
@@ -405,7 +405,7 @@
 }
 .t-card p:last-child { margin-bottom: 0; }
 
-/* — Legend card (White Stripes) — */
+/* Legend card (White Stripes) */
 .t-card--legend {
   background: linear-gradient(180deg, #1a1a1a 0%, #2a2521 100%);
   color: #f5f0e6;
@@ -572,6 +572,14 @@
   background: var(--arva-cream);
 }
 .t-figure-wide img { max-height: 460px; object-fit: cover; }
+
+/* Tall scans (posters and full newspaper pages) show the whole sheet.
+   Wide landscape photos stay on .t-figure-wide. */
+.t-figure-tall img {
+  max-height: none;
+  height: auto;
+  object-fit: contain;
+}
 
 /* Composite callout after timeline */
 .eras-composite {
@@ -1183,7 +1191,7 @@ p.electric-note {
   border-left-color: rgba(185, 48, 48, 0.4);
 }
 
-/* Today card — Living operations block */
+/* Today card: Living operations block */
 .today-ops {
   margin-top: 1.75rem;
   padding-top: 1.5rem;
@@ -1365,7 +1373,7 @@ p.electric-note {
 }
 .footer-col { min-width: 0; }
 
-/* Column 1 — logo + purpose */
+/* Column 1: logo + purpose */
 .footer-logo-link {
   display: inline-block;
   line-height: 0;
@@ -1386,7 +1394,7 @@ p.electric-note {
   max-width: 32ch;
 }
 
-/* Column 2 — 100% Canadian badge */
+/* Column 2: 100% Canadian badge */
 .footer-badge-col {
   display: flex;
   flex-direction: column;
@@ -1407,7 +1415,7 @@ p.electric-note {
   max-width: 24ch;
 }
 
-/* Columns 3 & 4 — links */
+/* Columns 3 & 4: links */
 .footer-heading {
   font-family: var(--font-serif);
   font-weight: 700;
